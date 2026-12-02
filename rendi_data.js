@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "02/12/2026 12:31",
+  "actualizado": "02/12/2026 14:45",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1595,
     "venta": 1645,
-    "fecha": "2026-12-02T12:00:00.000Z"
+    "fecha": "2026-12-02T14:00:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -131,34 +131,34 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Balanz",
-      "venta": 1628.0
+      "venta": 1630.0
+    },
+    {
+      "nombre": "Brubank",
+      "venta": 1630.0
     },
     {
       "nombre": "Reba",
       "venta": 1630.0
     },
     {
-      "nombre": "Brubank",
-      "venta": 1635.0
-    },
-    {
-      "nombre": "Plus",
-      "venta": 1635.0
-    },
-    {
-      "nombre": "Tienda Dólar",
-      "venta": 1635.0
-    },
-    {
-      "nombre": "Ualá",
-      "venta": 1635.0
-    },
-    {
       "nombre": "Banco del Sol",
-      "venta": 1637.0
+      "venta": 1633.0
     },
     {
       "nombre": "Cocos Bank",
+      "venta": 1638.0
+    },
+    {
+      "nombre": "Plus",
+      "venta": 1638.0
+    },
+    {
+      "nombre": "Tienda Dólar",
+      "venta": 1638.0
+    },
+    {
+      "nombre": "Ualá",
       "venta": 1638.0
     },
     {
