@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "02/12/2026 14:45",
+  "actualizado": "03/12/2026 13:43",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -17,7 +17,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.9,
+      "tna": 21.535,
       "tipo": "billetera"
     },
     {
@@ -47,7 +47,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.345,
+      "tna": 19.71,
       "tipo": "billetera"
     },
     {
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1595,
     "venta": 1645,
-    "fecha": "2026-12-02T14:00:00.000Z"
+    "fecha": "2026-12-03T13:00:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -130,24 +130,24 @@ window.RENDI_DATA = {
       "venta": 1575.5
     },
     {
+      "nombre": "Brubank",
+      "venta": 1628.0
+    },
+    {
       "nombre": "Balanz",
       "venta": 1630.0
     },
     {
-      "nombre": "Brubank",
-      "venta": 1630.0
-    },
-    {
-      "nombre": "Reba",
-      "venta": 1630.0
-    },
-    {
       "nombre": "Banco del Sol",
-      "venta": 1633.0
+      "venta": 1632.0
     },
     {
       "nombre": "Cocos Bank",
-      "venta": 1638.0
+      "venta": 1635.0
+    },
+    {
+      "nombre": "Reba",
+      "venta": 1635.0
     },
     {
       "nombre": "Plus",
@@ -158,12 +158,12 @@ window.RENDI_DATA = {
       "venta": 1638.0
     },
     {
-      "nombre": "Ualá",
-      "venta": 1638.0
-    },
-    {
       "nombre": "Banco Hipotecario",
       "venta": 1639.0
+    },
+    {
+      "nombre": "Banco Provincia",
+      "venta": 1640.0
     }
   ]
 };
