@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "03/12/2026 18:42",
+  "actualizado": "04/12/2026 08:11",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,25 +11,25 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 22.995,
+      "tna": 23.238333333333333,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.535,
+      "tna": 20.926666666666666,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.805,
+      "tna": 20.683333333333337,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.075,
+      "tna": 20.19666666666667,
       "tipo": "billetera"
     },
     {
@@ -47,13 +47,13 @@ window.RENDI_DATA = {
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.71,
+      "tna": 19.831666666666667,
       "tipo": "billetera"
     },
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 17.52,
+      "tna": 17.398333333333333,
       "tipo": "billetera"
     }
   ],
@@ -134,10 +134,6 @@ window.RENDI_DATA = {
       "venta": 1630.0
     },
     {
-      "nombre": "Reba",
-      "venta": 1630.0
-    },
-    {
       "nombre": "Banco del Sol",
       "venta": 1632.0
     },
@@ -155,6 +151,10 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "ICBC",
+      "venta": 1640.0
+    },
+    {
+      "nombre": "Reba",
       "venta": 1640.0
     },
     {
