@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "04/12/2026 08:11",
+  "actualizado": "04/12/2026 19:05",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -71,6 +71,12 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
+      "nombre": "Banco Supervielle S.A.",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 21.34,
+      "tipo": "banco"
+    },
+    {
       "nombre": "Banco De La Nacion Argentina",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 21.05,
@@ -90,12 +96,6 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Banco Credicoop Cooperativo Limitado",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 20.15,
-      "tipo": "banco"
-    },
-    {
-      "nombre": "Banco Supervielle S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 20.15,
       "tipo": "banco"
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1595,
     "venta": 1645,
-    "fecha": "2026-12-03T18:00:00.000Z"
+    "fecha": "2026-12-04T18:00:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -134,35 +134,35 @@ window.RENDI_DATA = {
       "venta": 1630.0
     },
     {
-      "nombre": "Banco del Sol",
-      "venta": 1632.0
+      "nombre": "ICBC",
+      "venta": 1630.0
     },
     {
       "nombre": "Banco Hipotecario",
       "venta": 1639.0
     },
     {
-      "nombre": "Brubank",
+      "nombre": "Banco del Sol",
       "venta": 1640.0
-    },
-    {
-      "nombre": "Cocos Bank",
-      "venta": 1640.0
-    },
-    {
-      "nombre": "ICBC",
-      "venta": 1640.0
-    },
-    {
-      "nombre": "Reba",
-      "venta": 1640.0
-    },
-    {
-      "nombre": "Ualá",
-      "venta": 1642.0
     },
     {
       "nombre": "Banco Ciudad",
+      "venta": 1645.0
+    },
+    {
+      "nombre": "Banco Nación",
+      "venta": 1645.0
+    },
+    {
+      "nombre": "Brubank",
+      "venta": 1645.0
+    },
+    {
+      "nombre": "Cocos Bank",
+      "venta": 1645.0
+    },
+    {
+      "nombre": "Ualá",
       "venta": 1645.0
     }
   ]
