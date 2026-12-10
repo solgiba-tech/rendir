@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "09/12/2026 04:00",
+  "actualizado": "10/12/2026 02:08",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,25 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.177500000000002,
+      "tna": 22.711111111111116,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.17,
+      "tna": 20.886111111111113,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.71375,
+      "tna": 20.72388888888889,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.2575,
+      "tna": 20.602222222222224,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Personal Pay",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 20.034444444444446,
       "tipo": "billetera"
     },
     {
@@ -45,15 +51,9 @@ window.RENDI_DATA = {
       "tipo": "billetera"
     },
     {
-      "nombre": "Personal Pay",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.98375,
-      "tipo": "billetera"
-    },
-    {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 17.7025,
+      "tna": 18.817777777777778,
       "tipo": "billetera"
     }
   ],
@@ -120,9 +120,9 @@ window.RENDI_DATA = {
     }
   ],
   "dolar_oficial": {
-    "compra": 1595,
-    "venta": 1645,
-    "fecha": "2026-12-04T18:55:00.000Z"
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-09T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -131,39 +131,39 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Balanz",
-      "venta": 1630.0
-    },
-    {
-      "nombre": "ICBC",
-      "venta": 1630.0
-    },
-    {
-      "nombre": "Banco Hipotecario",
-      "venta": 1639.0
+      "venta": 1638.0
     },
     {
       "nombre": "Banco del Sol",
       "venta": 1640.0
     },
     {
-      "nombre": "Banco Ciudad",
-      "venta": 1645.0
+      "nombre": "Banco Hipotecario",
+      "venta": 1644.0
     },
     {
-      "nombre": "Banco Nación",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Brubank",
+      "nombre": "ICBC",
       "venta": 1645.0
     },
     {
       "nombre": "Cocos Bank",
-      "venta": 1645.0
+      "venta": 1648.0
     },
     {
       "nombre": "Ualá",
       "venta": 1648.0
+    },
+    {
+      "nombre": "Banco Ciudad",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Banco Nación",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Banco Provincia",
+      "venta": 1650.0
     }
   ]
 };
