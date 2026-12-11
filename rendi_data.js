@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "10/12/2026 07:41",
+  "actualizado": "11/12/2026 04:12",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,31 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 22.711111111111116,
+      "tna": 22.7395,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.886111111111113,
+      "tna": 20.950999999999997,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.72388888888889,
+      "tna": 20.7685,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.602222222222224,
+      "tna": 20.586,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.034444444444446,
+      "tna": 20.038500000000003,
       "tipo": "billetera"
     },
     {
@@ -53,7 +53,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 18.817777777777778,
+      "tna": 18.834,
       "tipo": "billetera"
     }
   ],
@@ -68,6 +68,12 @@ window.RENDI_DATA = {
       "nombre": "Banco De La Provincia De Buenos Aires",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 23.15,
+      "tipo": "banco"
+    },
+    {
+      "nombre": "Banco Credicoop Cooperativo Limitado",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 21.94,
       "tipo": "banco"
     },
     {
@@ -95,12 +101,6 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
-      "nombre": "Banco Credicoop Cooperativo Limitado",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 20.15,
-      "tipo": "banco"
-    },
-    {
       "nombre": "Banco De Galicia Y Buenos Aires S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 19.86,
@@ -120,9 +120,9 @@ window.RENDI_DATA = {
     }
   ],
   "dolar_oficial": {
-    "compra": 1600,
-    "venta": 1650,
-    "fecha": "2026-12-09T18:55:00.000Z"
+    "compra": 1605,
+    "venta": 1655,
+    "fecha": "2026-12-10T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -131,22 +131,18 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Balanz",
-      "venta": 1638.0
+      "venta": 1641.0
     },
     {
       "nombre": "Banco del Sol",
-      "venta": 1640.0
+      "venta": 1641.0
     },
     {
-      "nombre": "Banco Hipotecario",
-      "venta": 1644.0
-    },
-    {
-      "nombre": "ICBC",
+      "nombre": "Reba",
       "venta": 1645.0
     },
     {
-      "nombre": "Cocos Bank",
+      "nombre": "Brubank",
       "venta": 1648.0
     },
     {
@@ -154,16 +150,20 @@ window.RENDI_DATA = {
       "venta": 1648.0
     },
     {
+      "nombre": "Banco Hipotecario",
+      "venta": 1649.0
+    },
+    {
+      "nombre": "Cocos Bank",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Banco Columbia",
+      "venta": 1652.0
+    },
+    {
       "nombre": "Banco Ciudad",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Banco Nación",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Banco Provincia",
-      "venta": 1650.0
+      "venta": 1655.0
     }
   ]
 };
