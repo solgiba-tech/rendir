@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "11/12/2026 08:43",
+  "actualizado": "12/12/2026 04:08",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,31 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 22.7395,
+      "tna": 22.829090909090905,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.950999999999997,
+      "tna": 20.937727272727273,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.7685,
+      "tna": 20.805,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.586,
+      "tna": 20.60590909090909,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.038500000000003,
+      "tna": 20.075,
       "tipo": "billetera"
     },
     {
@@ -53,7 +53,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 18.834,
+      "tna": 18.847272727272724,
       "tipo": "billetera"
     }
   ],
@@ -97,7 +97,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Banco Macro S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 20.45,
+      "tna": 20.75,
       "tipo": "banco"
     },
     {
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-10T18:55:00.000Z"
+    "fecha": "2026-12-11T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -135,19 +135,7 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Banco del Sol",
-      "venta": 1641.0
-    },
-    {
-      "nombre": "Reba",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Brubank",
-      "venta": 1648.0
-    },
-    {
-      "nombre": "Ualá",
-      "venta": 1648.0
+      "venta": 1642.0
     },
     {
       "nombre": "Banco Hipotecario",
@@ -158,11 +146,23 @@ window.RENDI_DATA = {
       "venta": 1650.0
     },
     {
+      "nombre": "Ualá",
+      "venta": 1650.0
+    },
+    {
       "nombre": "Banco Columbia",
       "venta": 1652.0
     },
     {
       "nombre": "Banco Ciudad",
+      "venta": 1655.0
+    },
+    {
+      "nombre": "Banco Nación",
+      "venta": 1655.0
+    },
+    {
+      "nombre": "Brubank",
       "venta": 1655.0
     }
   ]
