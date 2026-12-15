@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "12/12/2026 08:56",
+  "actualizado": "15/12/2026 08:34",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,31 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 22.829090909090905,
+      "tna": 22.968928571428574,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.937727272727273,
+      "tna": 21.37857142857143,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.805,
+      "tna": 20.83107142857143,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.60590909090909,
+      "tna": 20.64857142857143,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.075,
+      "tna": 20.022857142857145,
       "tipo": "billetera"
     },
     {
@@ -53,7 +53,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 18.847272727272724,
+      "tna": 18.849642857142857,
       "tipo": "billetera"
     }
   ],
@@ -101,15 +101,15 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
-      "nombre": "Banco De Galicia Y Buenos Aires S.A.",
+      "nombre": "Banco Santander Argentina S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 19.86,
+      "tna": 20.15,
       "tipo": "banco"
     },
     {
-      "nombre": "Banco Santander Argentina S.A.",
+      "nombre": "Banco De Galicia Y Buenos Aires S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 19.56,
+      "tna": 19.86,
       "tipo": "banco"
     },
     {
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-11T18:55:00.000Z"
+    "fecha": "2026-12-14T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -130,28 +130,32 @@ window.RENDI_DATA = {
       "venta": 1575.5
     },
     {
-      "nombre": "Balanz",
-      "venta": 1641.0
-    },
-    {
       "nombre": "Banco del Sol",
       "venta": 1642.0
+    },
+    {
+      "nombre": "Balanz",
+      "venta": 1643.0
+    },
+    {
+      "nombre": "Reba",
+      "venta": 1645.0
     },
     {
       "nombre": "Banco Hipotecario",
       "venta": 1649.0
     },
     {
+      "nombre": "Banco Columbia",
+      "venta": 1652.0
+    },
+    {
       "nombre": "Cocos Bank",
-      "venta": 1650.0
+      "venta": 1652.0
     },
     {
       "nombre": "Ualá",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Banco Columbia",
-      "venta": 1652.0
+      "venta": 1653.0
     },
     {
       "nombre": "Banco Ciudad",
@@ -159,10 +163,6 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Banco Nación",
-      "venta": 1655.0
-    },
-    {
-      "nombre": "Brubank",
       "venta": 1655.0
     }
   ]
