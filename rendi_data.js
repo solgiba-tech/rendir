@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "15/12/2026 11:36",
+  "actualizado": "15/12/2026 13:10",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-15T11:05:00.000Z"
+    "fecha": "2026-12-15T13:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -159,7 +159,7 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Ualá",
-      "venta": 1648.0
+      "venta": 1646.0
     },
     {
       "nombre": "Banco Hipotecario",
