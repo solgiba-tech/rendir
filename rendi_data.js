@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "16/12/2026 05:54",
+  "actualizado": "16/12/2026 06:56",
   "billeteras": [
     {
       "nombre": "Fiwind",
