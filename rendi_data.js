@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "15/12/2026 13:10",
+  "actualizado": "16/12/2026 04:04",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,31 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 22.968928571428574,
+      "tna": 22.994999999999997,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.37857142857143,
+      "tna": 21.48633333333333,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.83107142857143,
+      "tna": 20.878,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.64857142857143,
+      "tna": 20.68333333333333,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.022857142857145,
+      "tna": 20.050666666666665,
       "tipo": "billetera"
     },
     {
@@ -53,7 +53,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 18.849642857142857,
+      "tna": 18.907,
       "tipo": "billetera"
     }
   ],
@@ -71,9 +71,21 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
+      "nombre": "Banco De La Nacion Argentina",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 22.24,
+      "tipo": "banco"
+    },
+    {
       "nombre": "Banco Credicoop Cooperativo Limitado",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 21.94,
+      "tipo": "banco"
+    },
+    {
+      "nombre": "Banco Macro S.A.",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 21.64,
       "tipo": "banco"
     },
     {
@@ -83,19 +95,7 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
-      "nombre": "Banco De La Nacion Argentina",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 21.05,
-      "tipo": "banco"
-    },
-    {
       "nombre": "Banco Comafi Sociedad Anonima",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 20.75,
-      "tipo": "banco"
-    },
-    {
-      "nombre": "Banco Macro S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 20.75,
       "tipo": "banco"
@@ -120,9 +120,9 @@ window.RENDI_DATA = {
     }
   ],
   "dolar_oficial": {
-    "compra": 1605,
-    "venta": 1655,
-    "fecha": "2026-12-15T13:05:00.000Z"
+    "compra": 1600,
+    "venta": 1650,
+    "fecha": "2026-12-15T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -134,10 +134,6 @@ window.RENDI_DATA = {
       "venta": 1640.0
     },
     {
-      "nombre": "Brubank",
-      "venta": 1640.0
-    },
-    {
       "nombre": "Banco del Sol",
       "venta": 1642.0
     },
@@ -146,24 +142,28 @@ window.RENDI_DATA = {
       "venta": 1645.0
     },
     {
-      "nombre": "Plus",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Reba",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Tienda Dólar",
-      "venta": 1645.0
-    },
-    {
       "nombre": "Ualá",
-      "venta": 1646.0
+      "venta": 1648.0
     },
     {
       "nombre": "Banco Hipotecario",
       "venta": 1649.0
+    },
+    {
+      "nombre": "Banco Ciudad",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Banco Nación",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Brubank",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Plus",
+      "venta": 1650.0
     }
   ]
 };
