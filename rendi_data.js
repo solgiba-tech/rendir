@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "18/12/2026 19:40",
+  "actualizado": "18/12/2026 22:31",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,31 +11,31 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.10235294117647,
+      "tna": 23.116666666666667,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.406176470588232,
+      "tna": 21.514722222222222,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.93382352941176,
+      "tna": 20.9875,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.697647058823527,
+      "tna": 20.70361111111111,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.096470588235295,
+      "tna": 20.115555555555556,
       "tipo": "billetera"
     },
     {
@@ -53,7 +53,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.08735294117647,
+      "tna": 19.182777777777776,
       "tipo": "billetera"
     }
   ],
@@ -95,6 +95,12 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
+      "nombre": "Banco De Galicia Y Buenos Aires S.A.",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 21.05,
+      "tipo": "banco"
+    },
+    {
       "nombre": "Banco Comafi Sociedad Anonima",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 20.75,
@@ -104,12 +110,6 @@ window.RENDI_DATA = {
       "nombre": "Banco Santander Argentina S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 20.15,
-      "tipo": "banco"
-    },
-    {
-      "nombre": "Banco De Galicia Y Buenos Aires S.A.",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 19.86,
       "tipo": "banco"
     },
     {
