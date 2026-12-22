@@ -1,11 +1,41 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "22/12/2026 00:27",
+  "actualizado": "22/12/2026 17:28",
   "billeteras": [
     {
       "nombre": "Fiwind",
       "producto": "Cuenta remunerada (via comparatasas.ar)",
       "tna": 25.0,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Lemon Cash",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 23.134047619047617,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Ualá",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 21.482857142857142,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Claro Pay",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 21.048333333333332,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Mercado Pago",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 20.700714285714284,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Personal Pay",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 20.161904761904758,
       "tipo": "billetera"
     },
     {
@@ -18,6 +48,12 @@ window.RENDI_DATA = {
       "nombre": "Naranja X",
       "producto": "Cuenta remunerada (via comparatasas.ar)",
       "tna": 20.0,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Cocos",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 19.414523809523807,
       "tipo": "billetera"
     }
   ],
@@ -86,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-21T18:55:00.000Z"
+    "fecha": "2026-12-22T17:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -102,7 +138,11 @@ window.RENDI_DATA = {
       "venta": 1640.0
     },
     {
-      "nombre": "ICBC",
+      "nombre": "Reba",
+      "venta": 1640.0
+    },
+    {
+      "nombre": "Ualá",
       "venta": 1645.0
     },
     {
@@ -118,16 +158,12 @@ window.RENDI_DATA = {
       "venta": 1650.0
     },
     {
-      "nombre": "Reba",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Ualá",
-      "venta": 1650.0
-    },
-    {
       "nombre": "Banco Columbia",
       "venta": 1652.0
+    },
+    {
+      "nombre": "Banco Ciudad",
+      "venta": 1655.0
     }
   ]
 };
