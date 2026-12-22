@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "22/12/2026 17:28",
+  "actualizado": "22/12/2026 20:44",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -9,33 +9,15 @@ window.RENDI_DATA = {
       "tipo": "billetera"
     },
     {
-      "nombre": "Lemon Cash",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.134047619047617,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Ualá",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.482857142857142,
-      "tipo": "billetera"
-    },
-    {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.048333333333332,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Mercado Pago",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.700714285714284,
+      "tna": 21.070454545454545,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.161904761904758,
+      "tna": 20.174545454545452,
       "tipo": "billetera"
     },
     {
@@ -53,7 +35,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.414523809523807,
+      "tna": 19.49431818181818,
       "tipo": "billetera"
     }
   ],
@@ -122,7 +104,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-22T17:05:00.000Z"
+    "fecha": "2026-12-22T18:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -138,15 +120,11 @@ window.RENDI_DATA = {
       "venta": 1640.0
     },
     {
-      "nombre": "Reba",
-      "venta": 1640.0
+      "nombre": "Banco Hipotecario",
+      "venta": 1648.0
     },
     {
       "nombre": "Ualá",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Banco Hipotecario",
       "venta": 1648.0
     },
     {
@@ -155,6 +133,10 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Cocos Bank",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Reba",
       "venta": 1650.0
     },
     {
