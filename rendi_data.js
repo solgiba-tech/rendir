@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "22/12/2026 23:46",
+  "actualizado": "23/12/2026 17:01",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-22T18:55:00.000Z"
+    "fecha": "2026-12-23T16:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -138,32 +138,32 @@ window.RENDI_DATA = {
       "venta": 1640.0
     },
     {
+      "nombre": "Brubank",
+      "venta": 1640.0
+    },
+    {
+      "nombre": "Reba",
+      "venta": 1640.0
+    },
+    {
+      "nombre": "Cocos Bank",
+      "venta": 1642.0
+    },
+    {
+      "nombre": "Ualá",
+      "venta": 1643.0
+    },
+    {
       "nombre": "Banco Hipotecario",
       "venta": 1648.0
     },
     {
-      "nombre": "Ualá",
-      "venta": 1648.0
-    },
-    {
-      "nombre": "Brubank",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Cocos Bank",
-      "venta": 1650.0
-    },
-    {
-      "nombre": "Reba",
+      "nombre": "ICBC",
       "venta": 1650.0
     },
     {
       "nombre": "Banco Columbia",
       "venta": 1652.0
-    },
-    {
-      "nombre": "Banco Ciudad",
-      "venta": 1655.0
     }
   ]
 };
