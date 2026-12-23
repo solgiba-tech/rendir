@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "22/12/2026 20:44",
+  "actualizado": "22/12/2026 23:46",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -9,9 +9,27 @@ window.RENDI_DATA = {
       "tipo": "billetera"
     },
     {
+      "nombre": "Lemon Cash",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 23.144318181818182,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Ualá",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 21.568181818181817,
+      "tipo": "billetera"
+    },
+    {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
       "tna": 21.070454545454545,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Mercado Pago",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 20.705454545454543,
       "tipo": "billetera"
     },
     {
@@ -104,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-22T18:05:00.000Z"
+    "fecha": "2026-12-22T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
