@@ -1,41 +1,11 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "23/12/2026 17:01",
+  "actualizado": "23/12/2026 20:40",
   "billeteras": [
     {
       "nombre": "Fiwind",
       "producto": "Cuenta remunerada (via comparatasas.ar)",
       "tna": 25.0,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Lemon Cash",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.144318181818182,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Ualá",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.568181818181817,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Claro Pay",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.070454545454545,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Mercado Pago",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.705454545454543,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Personal Pay",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.174545454545452,
       "tipo": "billetera"
     },
     {
@@ -48,12 +18,6 @@ window.RENDI_DATA = {
       "nombre": "Naranja X",
       "producto": "Cuenta remunerada (via comparatasas.ar)",
       "tna": 20.0,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Cocos",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.49431818181818,
       "tipo": "billetera"
     }
   ],
@@ -122,7 +86,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-23T16:05:00.000Z"
+    "fecha": "2026-12-23T18:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -138,27 +102,27 @@ window.RENDI_DATA = {
       "venta": 1640.0
     },
     {
-      "nombre": "Brubank",
-      "venta": 1640.0
-    },
-    {
-      "nombre": "Reba",
-      "venta": 1640.0
-    },
-    {
-      "nombre": "Cocos Bank",
-      "venta": 1642.0
-    },
-    {
       "nombre": "Ualá",
-      "venta": 1643.0
+      "venta": 1647.0
     },
     {
       "nombre": "Banco Hipotecario",
       "venta": 1648.0
     },
     {
+      "nombre": "Brubank",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Cocos Bank",
+      "venta": 1650.0
+    },
+    {
       "nombre": "ICBC",
+      "venta": 1650.0
+    },
+    {
+      "nombre": "Reba",
       "venta": 1650.0
     },
     {
