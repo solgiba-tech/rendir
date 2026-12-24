@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "23/12/2026 23:52",
+  "actualizado": "24/12/2026 17:04",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -79,7 +79,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Banco Macro S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 21.64,
+      "tna": 21.94,
       "tipo": "banco"
     },
     {
@@ -116,7 +116,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-23T18:55:00.000Z"
+    "fecha": "2026-12-24T16:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -133,19 +133,15 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Cocos Bank",
-      "venta": 1646.0
-    },
-    {
-      "nombre": "Ualá",
-      "venta": 1647.0
+      "venta": 1645.0
     },
     {
       "nombre": "Banco Hipotecario",
       "venta": 1648.0
     },
     {
-      "nombre": "Brubank",
-      "venta": 1650.0
+      "nombre": "Ualá",
+      "venta": 1648.0
     },
     {
       "nombre": "ICBC",
@@ -158,6 +154,10 @@ window.RENDI_DATA = {
     {
       "nombre": "Banco Columbia",
       "venta": 1652.0
+    },
+    {
+      "nombre": "Banco Ciudad",
+      "venta": 1655.0
     }
   ]
 };
