@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "25/12/2026 20:22",
+  "actualizado": "25/12/2026 23:31",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -9,15 +9,27 @@ window.RENDI_DATA = {
       "tipo": "billetera"
     },
     {
+      "nombre": "Lemon Cash",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 23.169565217391305,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Ualá",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 21.535,
+      "tipo": "billetera"
+    },
+    {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.124375,
+      "tna": 21.090652173913043,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.18145833333333,
+      "tna": 20.170217391304348,
       "tipo": "billetera"
     },
     {
@@ -30,6 +42,12 @@ window.RENDI_DATA = {
       "nombre": "Naranja X",
       "producto": "Cuenta remunerada (via comparatasas.ar)",
       "tna": 20.0,
+      "tipo": "billetera"
+    },
+    {
+      "nombre": "Cocos",
+      "producto": "FCI Money Market (TNA estimada, base mensual)",
+      "tna": 19.551304347826086,
       "tipo": "billetera"
     }
   ],
@@ -98,7 +116,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-24T18:05:00.000Z"
+    "fecha": "2026-12-24T18:55:00.000Z"
   },
   "dolar_entidades": [
     {
