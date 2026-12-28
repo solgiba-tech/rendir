@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "25/12/2026 23:31",
+  "actualizado": "28/12/2026 20:54",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -9,27 +9,9 @@ window.RENDI_DATA = {
       "tipo": "billetera"
     },
     {
-      "nombre": "Lemon Cash",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.169565217391305,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Ualá",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.535,
-      "tipo": "billetera"
-    },
-    {
-      "nombre": "Claro Pay",
-      "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.090652173913043,
-      "tipo": "billetera"
-    },
-    {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.170217391304348,
+      "tna": 20.19232142857143,
       "tipo": "billetera"
     },
     {
@@ -47,7 +29,7 @@ window.RENDI_DATA = {
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 19.551304347826086,
+      "tna": 19.996785714285714,
       "tipo": "billetera"
     }
   ],
@@ -116,7 +98,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-24T18:55:00.000Z"
+    "fecha": "2026-12-28T21:55:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -129,19 +111,23 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Banco del Sol",
-      "venta": 1640.0
+      "venta": 1645.0
     },
     {
       "nombre": "Cocos Bank",
       "venta": 1647.0
     },
     {
-      "nombre": "Ualá",
-      "venta": 1647.0
-    },
-    {
       "nombre": "Banco Hipotecario",
       "venta": 1648.0
+    },
+    {
+      "nombre": "Ualá",
+      "venta": 1649.0
+    },
+    {
+      "nombre": "Brubank",
+      "venta": 1650.0
     },
     {
       "nombre": "ICBC",
@@ -154,10 +140,6 @@ window.RENDI_DATA = {
     {
       "nombre": "Banco Columbia",
       "venta": 1652.0
-    },
-    {
-      "nombre": "Banco Ciudad",
-      "venta": 1655.0
     }
   ]
 };
