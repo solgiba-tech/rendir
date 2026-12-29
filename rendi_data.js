@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "29/12/2026 01:21",
+  "actualizado": "29/12/2026 18:24",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-28T21:55:00.000Z"
+    "fecha": "2026-12-29T21:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -139,7 +139,7 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Cocos Bank",
-      "venta": 1647.0
+      "venta": 1645.0
     },
     {
       "nombre": "Banco Hipotecario",
@@ -147,7 +147,7 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Ualá",
-      "venta": 1649.0
+      "venta": 1648.0
     },
     {
       "nombre": "Brubank",
@@ -162,8 +162,8 @@ window.RENDI_DATA = {
       "venta": 1650.0
     },
     {
-      "nombre": "Banco Columbia",
-      "venta": 1652.0
+      "nombre": "Fiwind MEP",
+      "venta": 1650.4
     }
   ]
 };
