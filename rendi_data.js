@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "29/12/2026 23:55",
+  "actualizado": "30/12/2026 17:49",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -77,6 +77,12 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
+      "nombre": "Banco Comafi Sociedad Anonima",
+      "producto": "Plazo fijo 30 días (TEA)",
+      "tna": 21.94,
+      "tipo": "banco"
+    },
+    {
       "nombre": "Banco Credicoop Cooperativo Limitado",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 21.94,
@@ -101,12 +107,6 @@ window.RENDI_DATA = {
       "tipo": "banco"
     },
     {
-      "nombre": "Banco Comafi Sociedad Anonima",
-      "producto": "Plazo fijo 30 días (TEA)",
-      "tna": 20.75,
-      "tipo": "banco"
-    },
-    {
       "nombre": "Banco Santander Argentina S.A.",
       "producto": "Plazo fijo 30 días (TEA)",
       "tna": 20.15,
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-29T21:55:00.000Z"
+    "fecha": "2026-12-30T20:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -135,18 +135,18 @@ window.RENDI_DATA = {
     },
     {
       "nombre": "Banco del Sol",
-      "venta": 1645.0
+      "venta": 1643.0
     },
     {
       "nombre": "Cocos Bank",
-      "venta": 1645.0
-    },
-    {
-      "nombre": "Banco Hipotecario",
-      "venta": 1648.0
+      "venta": 1647.0
     },
     {
       "nombre": "Ualá",
+      "venta": 1647.0
+    },
+    {
+      "nombre": "Banco Hipotecario",
       "venta": 1648.0
     },
     {
@@ -158,12 +158,12 @@ window.RENDI_DATA = {
       "venta": 1650.0
     },
     {
-      "nombre": "Reba",
-      "venta": 1650.0
+      "nombre": "Banco Columbia",
+      "venta": 1652.0
     },
     {
-      "nombre": "Fiwind MEP",
-      "venta": 1650.4
+      "nombre": "Banco Ciudad",
+      "venta": 1655.0
     }
   ]
 };
