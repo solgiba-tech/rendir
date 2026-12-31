@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "30/12/2026 17:49",
+  "actualizado": "30/12/2026 21:22",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -11,37 +11,37 @@ window.RENDI_DATA = {
     {
       "nombre": "Lemon Cash",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 23.20896551724138,
+      "tna": 23.23833333333333,
       "tipo": "billetera"
     },
     {
       "nombre": "Ualá",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.76155172413793,
+      "tna": 21.851333333333333,
       "tipo": "billetera"
     },
     {
       "nombre": "Claro Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 21.295862068965516,
+      "tna": 21.340333333333334,
       "tipo": "billetera"
     },
     {
       "nombre": "Mercado Pago",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.767241379310345,
+      "tna": 20.780666666666665,
       "tipo": "billetera"
     },
     {
       "nombre": "Personal Pay",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.21344827586207,
+      "tna": 20.233166666666666,
       "tipo": "billetera"
     },
     {
       "nombre": "Cocos",
       "producto": "FCI Money Market (TNA estimada, base mensual)",
-      "tna": 20.049827586206895,
+      "tna": 20.1115,
       "tipo": "billetera"
     },
     {
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-30T20:05:00.000Z"
+    "fecha": "2026-12-30T21:05:00.000Z"
   },
   "dolar_entidades": [
     {
@@ -142,12 +142,12 @@ window.RENDI_DATA = {
       "venta": 1647.0
     },
     {
-      "nombre": "Ualá",
-      "venta": 1647.0
-    },
-    {
       "nombre": "Banco Hipotecario",
       "venta": 1648.0
+    },
+    {
+      "nombre": "Ualá",
+      "venta": 1649.0
     },
     {
       "nombre": "Brubank",
