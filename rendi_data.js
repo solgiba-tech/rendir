@@ -1,6 +1,6 @@
 // Generado automáticamente por rendi_ranking.py - no editar a mano.
 window.RENDI_DATA = {
-  "actualizado": "30/12/2026 21:22",
+  "actualizado": "30/12/2026 23:56",
   "billeteras": [
     {
       "nombre": "Fiwind",
@@ -122,7 +122,7 @@ window.RENDI_DATA = {
   "dolar_oficial": {
     "compra": 1605,
     "venta": 1655,
-    "fecha": "2026-12-30T21:05:00.000Z"
+    "fecha": "2026-12-30T21:55:00.000Z"
   },
   "dolar_entidades": [
     {
